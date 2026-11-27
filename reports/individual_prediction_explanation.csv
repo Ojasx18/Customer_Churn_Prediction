@@ -1,0 +1,13 @@
+feature,shap_value,business_label,direction
+tenure,0.8799649,customer tenure,increases churn risk
+ContractOrdinal,0.61259055,contract commitment level,increases churn risk
+MonthlyCharges,0.28536904,monthly charges,increases churn risk
+TotalCharges,0.25699568,total charges,increases churn risk
+IsFiberOptic,0.20350261,fiber optic service flag,increases churn risk
+MultipleLines_No,0.18037131,MultipleLines No,increases churn risk
+TechSupport_No,0.16733453,no tech support,increases churn risk
+SeniorCitizen,0.15519437,SeniorCitizen,increases churn risk
+PaymentMethod_Electronic check,0.1526655,electronic check payment method,increases churn risk
+OnlineSecurity_No,0.13318181,no online security,increases churn risk
+PaperlessBilling_No,0.100563206,PaperlessBilling No,increases churn risk
+OnlineBackup_No,0.06912391,OnlineBackup No,increases churn risk

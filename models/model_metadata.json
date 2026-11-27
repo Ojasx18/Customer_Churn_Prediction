@@ -1,0 +1,38 @@
+{
+  "best_model_name": "XGBoost + Class Weight",
+  "random_state": 42,
+  "test_size": 0.2,
+  "numeric_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "ContractOrdinal",
+    "TotalServices",
+    "ChargePerService",
+    "IsMonthToMonth",
+    "IsFiberOptic",
+    "HasTechSupport",
+    "HasOnlineSecurity"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "TenureBucket"
+  ],
+  "model_path": "models\\best_model.joblib",
+  "comparison_path": "reports\\model_comparison.csv"
+}

@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1,roc_auc,cv_best_f1,best_params
+XGBoost + Class Weight,0.7565649396735273,0.5277280858676208,0.7887700534759359,0.632368703108253,0.8429137926580383,0.6382475899214275,"{""model__colsample_bytree"": 0.9, ""model__learning_rate"": 0.05, ""model__max_depth"": 4, ""model__n_estimators"": 220, ""model__subsample"": 0.9}"
+Logistic Regression + SMOTE,0.7374024130589071,0.5034013605442177,0.7914438502673797,0.6153846153846154,0.8395954429202512,0.6299841521080459,"{""model__C"": 1.0}"
+XGBoost + SMOTE,0.7735982966643009,0.5604395604395604,0.6818181818181818,0.6151990349819059,0.8434989278979047,0.6344289997016846,"{""model__colsample_bytree"": 0.9, ""model__learning_rate"": 0.05, ""model__max_depth"": 3, ""model__n_estimators"": 120, ""model__subsample"": 0.9}"
+Logistic Regression + Class Weights,0.7345635202271115,0.5,0.7834224598930482,0.6104166666666667,0.8412203880234571,0.6291575621153256,"{""model__C"": 0.1}"

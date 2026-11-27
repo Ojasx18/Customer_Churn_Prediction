@@ -1,0 +1,58 @@
+feature,mean_abs_shap,business_label
+ContractOrdinal,0.7843679,contract commitment level
+tenure,0.46684712,customer tenure
+MonthlyCharges,0.24307479,monthly charges
+IsFiberOptic,0.2126609,fiber optic service flag
+OnlineSecurity_No,0.20920336,no online security
+TotalCharges,0.17290498,total charges
+PaymentMethod_Electronic check,0.17013742,electronic check payment method
+TechSupport_No,0.14977631,no tech support
+PaperlessBilling_No,0.11065464,PaperlessBilling No
+MultipleLines_No,0.108206466,MultipleLines No
+StreamingMovies_Yes,0.08713106,StreamingMovies Yes
+ChargePerService,0.082886055,charge per subscribed service
+IsMonthToMonth,0.063540585,month-to-month contract flag
+OnlineBackup_No,0.05476155,OnlineBackup No
+StreamingTV_Yes,0.051134974,StreamingTV Yes
+Dependents_No,0.04640763,Dependents No
+SeniorCitizen,0.04252396,SeniorCitizen
+PaymentMethod_Mailed check,0.025570866,PaymentMethod Mailed check
+gender_Female,0.024077935,gender Female
+StreamingTV_No,0.022280205,StreamingTV No
+Partner_No,0.020722402,Partner No
+Contract_Two year,0.018359924,two-year contract
+PaperlessBilling_Yes,0.016824827,paperless billing
+PhoneService_No,0.016699588,PhoneService No
+PaymentMethod_Bank transfer (automatic),0.016663961,PaymentMethod Bank transfer (automatic)
+TotalServices,0.016497932,number of subscribed services
+HasTechSupport,0.014970161,tech support availability
+StreamingMovies_No,0.012458491,StreamingMovies No
+PaymentMethod_Credit card (automatic),0.012322496,PaymentMethod Credit card (automatic)
+Contract_One year,0.010534149,one-year contract
+MultipleLines_Yes,0.009776776,MultipleLines Yes
+TenureBucket_49-60,0.008326002,TenureBucket 49-60
+InternetService_Fiber optic,0.008103888,fiber optic internet service
+DeviceProtection_No,0.0076179146,DeviceProtection No
+InternetService_DSL,0.006405139,DSL internet service
+HasOnlineSecurity,0.006082684,online security availability
+Dependents_Yes,0.0057590245,Dependents Yes
+OnlineBackup_Yes,0.0052185967,OnlineBackup Yes
+TenureBucket_13-24,0.003093159,13-24 month tenure bucket
+DeviceProtection_Yes,0.003048258,DeviceProtection Yes
+gender_Male,0.0028637138,gender Male
+TenureBucket_25-48,0.0020877644,TenureBucket 25-48
+PhoneService_Yes,0.0017368312,PhoneService Yes
+TenureBucket_0-12,0.0016592677,0-12 month tenure bucket
+Partner_Yes,0.0011529806,Partner Yes
+InternetService_No,0.0,no internet service
+MultipleLines_No phone service,0.0,MultipleLines No phone service
+OnlineBackup_No internet service,0.0,OnlineBackup No internet service
+OnlineSecurity_No internet service,0.0,OnlineSecurity No internet service
+StreamingTV_No internet service,0.0,StreamingTV No internet service
+TechSupport_Yes,0.0,TechSupport Yes
+TechSupport_No internet service,0.0,TechSupport No internet service
+DeviceProtection_No internet service,0.0,DeviceProtection No internet service
+OnlineSecurity_Yes,0.0,OnlineSecurity Yes
+Contract_Month-to-month,0.0,month-to-month contract
+StreamingMovies_No internet service,0.0,StreamingMovies No internet service
+TenureBucket_61-72,0.0,TenureBucket 61-72

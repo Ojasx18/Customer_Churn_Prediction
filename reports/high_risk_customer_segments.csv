@@ -1,0 +1,17 @@
+segment,segment_value,high_risk_customers,avg_churn_probability,avg_monthly_charge,actual_churn_rate
+Contract,Month-to-month,449,0.7789,74.53,0.5702
+Contract,One year,7,0.6406,101.69,0.1429
+InternetService,Fiber optic,345,0.7937,85.89,0.5797
+InternetService,DSL,96,0.7378,44.23,0.5312
+InternetService,No,15,0.6373,19.94,0.4
+OnlineSecurity,No,400,0.7869,76.01,0.585
+OnlineSecurity,Yes,41,0.7291,84.69,0.4146
+OnlineSecurity,No internet service,15,0.6373,19.94,0.4
+TechSupport,No,394,0.7878,75.62,0.5914
+TechSupport,Yes,47,0.7287,86.88,0.383
+TechSupport,No internet service,15,0.6373,19.94,0.4
+TenureBucket,0-12,287,0.8105,67.28,0.6167
+TenureBucket,13-24,80,0.7387,84.21,0.5375
+TenureBucket,25-48,66,0.7146,91.57,0.4545
+TenureBucket,49-60,18,0.6771,88.24,0.2778
+TenureBucket,61-72,5,0.6276,99.7,0.4

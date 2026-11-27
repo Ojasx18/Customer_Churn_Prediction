@@ -1,0 +1,26 @@
+customerID,churn_probability,actual_churn,Contract,tenure,InternetService,MonthlyCharges,TotalServices,TechSupport,OnlineSecurity,PaymentMethod
+5178-LMXOP,0.97298753,1,Month-to-month,1,Fiber optic,95.1,4,No,No,Electronic check
+0295-PPHDO,0.9685929,1,Month-to-month,1,Fiber optic,95.45,4,No,No,Electronic check
+1069-XAIEM,0.9657499,1,Month-to-month,1,Fiber optic,85.05,3,No,No,Electronic check
+9248-OJYKK,0.9624739,1,Month-to-month,1,Fiber optic,76.45,2,No,No,Electronic check
+2609-IAICY,0.9602441,1,Month-to-month,1,Fiber optic,77.15,2,No,No,Electronic check
+6861-XWTWQ,0.9547391,1,Month-to-month,7,Fiber optic,99.25,5,No,No,Electronic check
+6023-YEBUP,0.95202357,1,Month-to-month,3,Fiber optic,100.95,5,No,No,Electronic check
+9057-SIHCH,0.9507768,1,Month-to-month,3,Fiber optic,96.6,4,No,No,Electronic check
+2514-GINMM,0.95002514,1,Month-to-month,1,Fiber optic,79.5,2,No,No,Electronic check
+0679-IDSTG,0.94699013,1,Month-to-month,1,Fiber optic,69.25,1,No,No,Electronic check
+0655-RBDUG,0.94560367,1,Month-to-month,7,Fiber optic,98.05,5,No,No,Bank transfer (automatic)
+8375-DKEBR,0.9451416,1,Month-to-month,1,Fiber optic,69.6,1,No,No,Electronic check
+4415-IJZTP,0.94363844,1,Month-to-month,1,Fiber optic,74.5,2,No,No,Electronic check
+6230-BSUXY,0.9434503,1,Month-to-month,1,Fiber optic,85.0,3,No,No,Electronic check
+1400-MMYXY,0.9424826,1,Month-to-month,3,Fiber optic,105.9,6,No,No,Electronic check
+2254-DLXRI,0.9418369,0,Month-to-month,1,Fiber optic,79.15,3,No,No,Mailed check
+7181-BQYBV,0.94155115,1,Month-to-month,1,Fiber optic,102.45,6,No,Yes,Electronic check
+5196-SGOAK,0.9407604,1,Month-to-month,1,Fiber optic,75.7,2,No,No,Electronic check
+7180-PISOG,0.9390044,1,Month-to-month,1,Fiber optic,74.5,2,No,No,Electronic check
+6372-RFVNS,0.9383262,1,Month-to-month,1,Fiber optic,78.8,2,No,No,Electronic check
+8161-QYMTT,0.9381569,0,Month-to-month,7,Fiber optic,94.1,4,No,No,Electronic check
+4927-WWOOZ,0.9380648,0,Month-to-month,2,Fiber optic,91.45,4,No,No,Electronic check
+1820-TQVEV,0.9375225,1,Month-to-month,1,Fiber optic,69.55,1,No,No,Electronic check
+3716-BDVDB,0.9375225,1,Month-to-month,1,Fiber optic,69.1,1,No,No,Electronic check
+8593-WHYHV,0.9371509,1,Month-to-month,3,Fiber optic,85.3,3,No,No,Electronic check
